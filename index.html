@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আদর্শ শিক্ষা নিকেতন - আমাদের ওয়েবসাইট</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* হেডার স্টাইল */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        /* নেভিগেশন মেনু */
+        nav {
+            background-color: #112240;
+            text-align: center;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            margin: 0 5px;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #ffb703;
+            color: #112240;
+        }
+        /* নোটিশ বার */
+        .notice-bar {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 10px 15px;
+            border-bottom: 2px solid #ffeeba;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+        .notice-title {
+            background: #d9534f;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-right: 12px;
+            white-space: nowrap;
+        }
+        /* মূল কন্টেইনার */
+        .container {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+        .card h2 {
+            color: #1e3c72;
+            border-bottom: 3px solid #ffb703;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        /* লিস্ট স্টাইল */
+        ul.dept-list {
+            list-style-type: square;
+            margin-left: 25px;
+        }
+        ul.dept-list li {
+            margin-bottom: 8px;
+            font-size: 17px;
+        }
+        /* টেবিল স্টাইল */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #1e3c72;
+            color: white;
+            padding: 12px;
+            text-align: center;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        /* ফুটার */
+        footer {
+            background-color: #112240;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- হেডার সেকশন -->
+    <header>
+        <h1>আদর্শ শিক্ষা নিকেতন</h1>
+        <p>শিক্ষা, শৃঙ্খলা ও নৈতিকতার এক অনন্য বিদ্যাপীঠ | স্থাপিত: ১৯৯৫</p>
+        <p>EIIN: ১২৩৪৫৬ | রাজশাহী, বাংলাদেশ</p>
+    </header>
+
+    <!-- মেনু বার -->
+    <nav>
+        <a href="#about">পরিচিতি</a>
+        <a href="#departments">বিভাগসমূহ</a>
+        <a href="#routine">ক্লাস রুটিন</a>
+        <a href="#contact">যোগাযোগ</a>
+    </nav>
+
+    <!-- চলমান নোটিশ -->
+    <div class="notice-bar">
+        <span class="notice-title">নোটিশ:</span>
+        <marquee behavior="scroll" direction="left">
+            আগামী ২০ নভেম্বর থেকে বার্ষিক পরীক্ষা শুরু হবে। সকল শিক্ষার্থীকে প্রবেশপত্র সংগ্রহের নির্দেশ দেওয়া হলো। একাদশ শ্রেণির আইসিটি প্র্যাকটিক্যাল ক্লাস আগামীকাল সকাল ১০টায় অনুষ্ঠিত হবে।
+        </marquee>
+    </div>
+
+    <!-- মূল কন্টেন্ট -->
+    <div class="container">
+
+        <!-- পরিচিতি সেকশন -->
+        <div class="card" id="about">
+            <h2>প্রতিষ্ঠানের পরিচিতি</h2>
+            <p>আদর্শ শিক্ষা নিকেতন আমাদের অঞ্চলের একটি অন্যতম সেরা শিক্ষাপ্রতিষ্ঠান। এখানে আধুনিক মাল্টিমিডিয়া ক্লাসরুম, সমৃদ্ধ কম্পিউটার ল্যাব, বিজ্ঞানাগার এবং অভিজ্ঞ শিক্ষকমণ্ডলীর মাধ্যমে অত্যন্ত যত্নসহকারে পাঠদান করা হয়। পড়াশোনার পাশাপাশি বিতর্ক, খেলাধুলা ও সাংস্কৃতিক কর্মকাণ্ডে আমাদের শিক্ষার্থীরা জাতীয় পর্যায়ে কৃতিত্বের স্বাক্ষর রাখছে।</p>
+        </div>
+
+        <!-- বিভাগসমূহ (List) -->
+        <div class="card" id="departments">
+            <h2>আমাদের বিভাগ ও সুবিধাসমূহ</h2>
+            <ul class="dept-list">
+                <li><strong>বিজ্ঞান বিভাগ:</strong> পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান ও উচ্চতর গণিতের আধুনিক ল্যাব।</li>
+                <li><strong>ব্যবসায় শিক্ষা বিভাগ:</strong> আধুনিক ব্যাংকিং ও হিসাববিজ্ঞান চর্চা।</li>
+                <li><strong>মানবিক বিভাগ:</strong> ইতিহাস, অর্থনীতি ও পৌরনীতির সৃজনশীল পাঠদান।</li>
+                <li><strong>আইসিটি ও রোবটিক্স ক্লাব:</strong> ওয়েব ডিজাইন, প্রোগ্রামিং এবং প্রযুক্তির ব্যবহারিক প্রশিক্ষণ।</li>
+                <li><strong>ডিবেটিং ক্লাব:</strong> বাংলা ও ইংরেজি সংসদীয় বিতর্কের নিয়মিত চর্চা।</li>
+            </ul>
+        </div>
+
+        <!-- ক্লাস রুটিন ও তথ্য (Table) -->
+        <div class="card" id="routine">
+            <h2>একাদশ ও দ্বাদশ শ্রেণির সময়সূচি</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>শ্রেণি ও বিভাগ</th>
+                        <th>ক্লাস শুরুর সময়</th>
+                        <th>রুম নম্বর</th>
+                        <th>দায়িত্বপ্রাপ্ত শিক্ষক</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>একাদশ শ্রেণি (বিজ্ঞান)</td>
+                        <td>সকাল ৮:৩০ মিনিট</td>
+                        <td>কক্ষ - ১০১</td>
+                        <td>মোঃ রফিকুল ইসলাম</td>
+                    </tr>
+                    <tr>
+                        <td>একাদশ শ্রেণি (ব্যবসায় শিক্ষা)</td>
+                        <td>সকাল ৯:১৫ মিনিট</td>
+                        <td>কক্ষ - ১০২</td>
+                        <td>নাজমা খাতুন</td>
+                    </tr>
+                    <tr>
+                        <td>দ্বাদশ শ্রেণি (বিজ্ঞান)</td>
+                        <td>সকাল ১০:০০ মিনিট</td>
+                        <td>কক্ষ - ২০১</td>
+                        <td>আব্দুল করিম</td>
+                    </tr>
+                    <tr>
+                        <td>আইসিটি ল্যাব প্র্যাকটিক্যাল</td>
+                        <td>দুপুর ১২:০০ মিনিট</td>
+                        <td>কম্পিউটার ল্যাব - ১</td>
+                        <td>আইসিটি বিভাগ</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- যোগাযোগ -->
+        <div class="card" id="contact">
+            <h2>যোগাযোগের ঠিকানা</h2>
+            <p><strong>ঠিকানা:</strong> কাদিরগঞ্জ, রাজশাহী, বাংলাদেশ।</p>
+            <p><strong>ফোন:</strong> ০১৭০০-০০০০০০</p>
+            <p><strong>ইমেইল:</strong> info@adarshaschool.edu.bd</p>
+        </div>
+
+    </div>
+
+    <!-- ফুটার -->
+    <footer>
+        <p>&copy; ২০২৬ আদর্শ শিক্ষা নিকেতন | সর্বস্বত্ব সংরক্ষিত</p>
+        <p>ওয়েবসাইট তৈরি করেছে: একাদশ শ্রেণির শিক্ষার্থীবৃন্দ (ICT Project)</p>
+    </footer>
+
+</body>
+</html>
