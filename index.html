@@ -1,10 +1,659 @@
-<html>
-<body bgcolor="pink">
-Tohura
-<p>Hello</p>
-<i>this is italic</i>
-<a href="file:///C:/Users/LENOVO/Desktop/parul.html">
-HI</a>
-<img width="100" height="100" src="C:\Users\LENOVO\Pictures\Screenshots\Screenshot 2026-08-27 122953.png"
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaPulse — Modern Workspace & Project Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Configure Tailwind to use Inter as default sans font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-indigo-200 selection:text-indigo-900">
+
+    <!-- ==========================================
+         1. STICKY NAVIGATION BAR
+    =========================================== -->
+    <header class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-700 to-violet-600 bg-clip-text text-transparent">
+                        NovaPulse
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#features" class="hover:text-indigo-600 transition-colors">Features</a>
+                    <a href="#workflow" class="hover:text-indigo-600 transition-colors">Workflow</a>
+                    <a href="#projects" class="hover:text-indigo-600 transition-colors">Project Table</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#projects" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-sm font-semibold shadow-md shadow-indigo-500/25 hover:shadow-lg hover:from-indigo-500 hover:to-violet-500 transition-all">
+                        Explore Data
+                    </a>
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#features" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Features</a>
+            <a href="#workflow" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Workflow</a>
+            <a href="#projects" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Project Table</a>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         2. VIBRANT GRADIENT HERO SECTION
+    =========================================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 text-white">
+        <!-- Decorative Soft Glows -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-400/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-amber-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+            <div class="max-w-3xl mx-auto text-center">
+                <!-- Eyebrow Pill -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs sm:text-sm font-medium text-indigo-50 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Streamlined Team Operations &amp; Live Tracking
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Organize Your Work with
+                    <span class="bg-gradient-to-r from-amber-300 via-emerald-300 to-teal-200 bg-clip-text text-transparent">
+                        Clarity &amp; Style
+                    </span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-indigo-100/90 leading-relaxed mb-10 max-w-2xl mx-auto">
+                    Discover a vibrant, thoughtfully crafted workspace featuring structured feature highlights, step-by-step workflows, and a real-time searchable project directory.
+                </p>
+
+                <!-- Hero Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#projects" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white text-indigo-700 font-bold text-sm sm:text-base shadow-xl shadow-indigo-900/20 hover:bg-indigo-50 hover:-translate-y-0.5 transition-all">
+                        View Live Project Table
+                    </a>
+                    <a href="#features" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white/15 backdrop-blur-sm border border-white/25 text-white font-semibold text-sm sm:text-base hover:bg-white/25 hover:-translate-y-0.5 transition-all">
+                        Explore Capabilities
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-24">
+
+        <!-- ==========================================
+             3. ATTRACTIVE CUSTOM-STYLED LISTS
+        =========================================== -->
+        <section id="features" class="scroll-mt-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+
+                <!-- LEFT COLUMN: Rich Icon-Based Unordered Feature List -->
+                <div>
+                    <div class="mb-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider mb-3">
+                            Core Capabilities
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                            Built for Modern Teams
+                        </h2>
+                        <p class="mt-3 text-slate-600 text-base leading-relaxed">
+                            Everything you need to plan, collaborate, and deliver high-impact projects without friction.
+                        </p>
+                    </div>
+
+                    <!-- Unordered Feature List with Hover Cards -->
+                    <ul class="space-y-4">
+                        <!-- Item 1: Indigo -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 hover:-translate-y-0.5 transition-all duration-200">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-700 transition-colors">
+                                    Lightning-Fast Performance
+                                </h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Instantaneous filtering, responsive layouts, and zero-lag interactions across desktop and mobile devices.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Item 2: Emerald -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-emerald-300 hover:-translate-y-0.5 transition-all duration-200">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+                                    Enterprise-Grade Reliability
+                                </h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Built with clean semantic architecture, automatic backups, and transparent role-based permissions.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Item 3: Violet -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-violet-300 hover:-translate-y-0.5 transition-all duration-200">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center group-hover:bg-violet-600 group-hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+                                    Actionable Visual Insights
+                                </h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Color-coded status indicators and structured summaries help you spot priorities at a single glance.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Item 4: Amber -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-amber-300 hover:-translate-y-0.5 transition-all duration-200">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors">
+                                    Seamless Team Alignment
+                                </h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Keep designers, engineers, and stakeholders synchronized with shared milestones and clear ownership.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- RIGHT COLUMN: Styled Ordered List (Step-by-Step Workflow) -->
+                <div id="workflow" class="scroll-mt-24">
+                    <div class="mb-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-bold uppercase tracking-wider mb-3">
+                            Step-by-Step Process
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                            How It Works
+                        </h2>
+                        <p class="mt-3 text-slate-600 text-base leading-relaxed">
+                            Follow our four-step workflow to move effortlessly from initial concept to successful launch.
+                        </p>
+                    </div>
+
+                    <!-- Ordered Workflow List with Gradient Numbered Badges -->
+                    <ol class="relative space-y-5">
+                        <!-- Step 1 -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-all">
+                            <div class="flex-shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 to-indigo-700 text-white font-extrabold text-base flex items-center justify-center shadow-md shadow-indigo-500/30 group-hover:scale-105 transition-transform">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900">Define Scope &amp; Objectives</h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Set clear deliverables, assign project leads, and align on target timelines in minutes.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Step 2 -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-all">
+                            <div class="flex-shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-700 text-white font-extrabold text-base flex items-center justify-center shadow-md shadow-violet-500/30 group-hover:scale-105 transition-transform">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900">Design &amp; Prototype Rapidly</h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Collaborate on wireframes, component systems, and interactive prototypes with real-time feedback.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Step 3 -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-all">
+                            <div class="flex-shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white font-extrabold text-base flex items-center justify-center shadow-md shadow-emerald-500/30 group-hover:scale-105 transition-transform">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900">Build, Test &amp; Refine</h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Ship clean iterations, run automated quality checks, and monitor progress in the live tracker.
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Step 4 -->
+                        <li class="group flex items-start gap-4 p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-all">
+                            <div class="flex-shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white font-extrabold text-base flex items-center justify-center shadow-md shadow-amber-500/30 group-hover:scale-105 transition-transform">
+                                04
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-slate-900">Launch &amp; Measure Impact</h3>
+                                <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                                    Deploy with confidence, celebrate milestones, and track ongoing performance metrics effortlessly.
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. INTERACTIVE RESPONSIVE DATA TABLE
+        =========================================== -->
+        <section id="projects" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xl shadow-slate-200/50 overflow-hidden">
+                
+                <!-- Table Top Bar: Title, Search & Filter Pills -->
+                <div class="p-6 sm:p-8 border-b border-slate-200/80 bg-gradient-to-r from-slate-50 via-white to-indigo-50/40">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-2">
+                                Live Directory
+                            </span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                Active Projects &amp; Deliverables
+                            </h2>
+                            <p class="mt-1 text-sm text-slate-600">
+                                Search by project name, team lead, department, or filter by current status.
+                            </p>
+                        </div>
+
+                        <!-- Search Input -->
+                        <div class="relative w-full lg:w-80">
+                            <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                                </svg>
+                            </div>
+                            <input
+                                type="text"
+                                id="tableSearch"
+                                placeholder="Search projects, leads, teams..."
+                                class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-800 placeholder-slate-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Status Filter Buttons & Live Count -->
+                    <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+                        <div class="flex flex-wrap items-center gap-2" id="statusFilters">
+                            <button data-status="all" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white shadow-sm transition-all">
+                                All
+                            </button>
+                            <button data-status="completed" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 transition-all">
+                                Completed
+                            </button>
+                            <button data-status="in progress" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition-all">
+                                In Progress
+                            </button>
+                            <button data-status="review" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 transition-all">
+                                In Review
+                            </button>
+                            <button data-status="planned" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-violet-50 hover:text-violet-700 transition-all">
+                                Planned
+                            </button>
+                        </div>
+
+                        <p class="text-xs font-medium text-slate-500">
+                            Showing <span id="visibleCount" class="font-bold text-slate-800">8</span> of <span id="totalCount" class="font-bold text-slate-800">8</span> projects
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Responsive Table Wrapper -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-xs uppercase tracking-wider">
+                                <th class="py-4 px-6 font-semibold">Project Name</th>
+                                <th class="py-4 px-6 font-semibold">Team Lead</th>
+                                <th class="py-4 px-6 font-semibold">Department</th>
+                                <th class="py-4 px-6 font-semibold">Status</th>
+                                <th class="py-4 px-6 font-semibold">Budget</th>
+                                <th class="py-4 px-6 font-semibold text-right">Due Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="projectTableBody" class="divide-y divide-slate-200/70 text-sm">
+                            <!-- Row 1 -->
+                            <tr data-status="completed" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Aurora Design System</td>
+                                <td class="py-4 px-6 text-slate-700">Maya Lin</td>
+                                <td class="py-4 px-6 text-slate-600">Product Design</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                        Completed
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$42,500</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Nov 18, 2026</td>
+                            </tr>
+
+                            <!-- Row 2 -->
+                            <tr data-status="in progress" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Cloud Analytics Engine</td>
+                                <td class="py-4 px-6 text-slate-700">Tariq Hassan</td>
+                                <td class="py-4 px-6 text-slate-600">Engineering</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
+                                        In Progress
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$85,000</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Dec 15, 2026</td>
+                            </tr>
+
+                            <!-- Row 3 -->
+                            <tr data-status="review" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Mobile Checkout Revamp</td>
+                                <td class="py-4 px-6 text-slate-700">Elena Rostova</td>
+                                <td class="py-4 px-6 text-slate-600">E-Commerce</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                                        In Review
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$31,200</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Dec 08, 2026</td>
+                            </tr>
+
+                            <!-- Row 4 -->
+                            <tr data-status="completed" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Q4 Brand Campaign</td>
+                                <td class="py-4 px-6 text-slate-700">Daniel Brooks</td>
+                                <td class="py-4 px-6 text-slate-600">Marketing</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                        Completed
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$28,900</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Nov 29, 2026</td>
+                            </tr>
+
+                            <!-- Row 5 -->
+                            <tr data-status="planned" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">AI Support Assistant</td>
+                                <td class="py-4 px-6 text-slate-700">Nadia Karim</td>
+                                <td class="py-4 px-6 text-slate-600">Customer Success</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-violet-100 text-violet-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-violet-500"></span>
+                                        Planned
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$64,000</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Jan 22, 2027</td>
+                            </tr>
+
+                            <!-- Row 6 -->
+                            <tr data-status="in progress" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Zero-Trust Security Audit</td>
+                                <td class="py-4 px-6 text-slate-700">Marcus Vance</td>
+                                <td class="py-4 px-6 text-slate-600">Infrastructure</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
+                                        In Progress
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$51,000</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Dec 20, 2026</td>
+                            </tr>
+
+                            <!-- Row 7 -->
+                            <tr data-status="review" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Partner Portal v2.0</td>
+                                <td class="py-4 px-6 text-slate-700">Sofia Alvarez</td>
+                                <td class="py-4 px-6 text-slate-600">Operations</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                                        In Review
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$37,800</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Dec 11, 2026</td>
+                            </tr>
+
+                            <!-- Row 8 -->
+                            <tr data-status="planned" class="project-row odd:bg-white even:bg-slate-50/70 hover:bg-indigo-50/60 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-slate-900">Global Localization Suite</td>
+                                <td class="py-4 px-6 text-slate-700">Kenji Sato</td>
+                                <td class="py-4 px-6 text-slate-600">Growth</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-violet-100 text-violet-700">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-violet-500"></span>
+                                        Planned
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 font-medium text-slate-800">$48,500</td>
+                                <td class="py-4 px-6 text-right text-slate-600">Feb 05, 2027</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty State (Shown when search/filter returns 0 rows) -->
+                <div id="emptyState" class="hidden py-14 px-6 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mb-4">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-800">No matching projects found</h3>
+                    <p class="mt-1 text-sm text-slate-500">Try adjusting your search query or selecting a different status filter.</p>
+                    <button id="resetFiltersBtn" class="mt-4 px-4 py-2 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold hover:bg-indigo-100 transition-colors">
+                        Reset Filters
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         5. CLEAN MODERN FOOTER
+    =========================================== -->
+    <footer class="bg-white border-t border-slate-200/80 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <!-- Brand -->
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-lg font-extrabold text-slate-900">NovaPulse</span>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-600">
+                    <a href="#features" class="hover:text-indigo-600 transition-colors">Features</a>
+                    <a href="#workflow" class="hover:text-indigo-600 transition-colors">Workflow</a>
+                    <a href="#projects" class="hover:text-indigo-600 transition-colors">Projects</a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="text-sm text-slate-500">
+                    &copy; <span id="currentYear">2026</span> NovaPulse. Crafted with care.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         LIGHT INTERACTIVE JAVASCRIPT
+    =========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                // Set current year in footer
+                const yearEl = document.getElementById('currentYear');
+                if (yearEl) {
+                    yearEl.textContent = new Date().getFullYear();
+                }
+
+                // Mobile Navigation Toggle
+                const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+                const mobileMenu = document.getElementById('mobileMenu');
+
+                if (mobileMenuBtn && mobileMenu) {
+                    mobileMenuBtn.addEventListener('click', () => {
+                        mobileMenu.classList.toggle('hidden');
+                    });
+
+                    // Close mobile menu when a link is clicked
+                    mobileMenu.querySelectorAll('a').forEach(link => {
+                        link.addEventListener('click', () => {
+                            mobileMenu.classList.add('hidden');
+                        });
+                    });
+                }
+
+                // Interactive Table Search & Status Filtering
+                const searchInput = document.getElementById('tableSearch');
+                const filterButtons = document.querySelectorAll('.filter-btn');
+                const rows = document.querySelectorAll('.project-row');
+                const visibleCountEl = document.getElementById('visibleCount');
+                const totalCountEl = document.getElementById('totalCount');
+                const emptyState = document.getElementById('emptyState');
+                const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+
+                let activeStatus = 'all';
+
+                if (totalCountEl) {
+                    totalCountEl.textContent = rows.length;
+                }
+
+                /**
+                 * Filters table rows based on the current search query and active status filter.
+                 */
+                function filterTable() {
+                    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+                    let visibleCount = 0;
+
+                    rows.forEach(row => {
+                        const rowText = row.textContent.toLowerCase();
+                        const rowStatus = row.getAttribute('data-status') || '';
+
+                        const matchesSearch = rowText.includes(query);
+                        const matchesStatus = activeStatus === 'all' || rowStatus === activeStatus;
+
+                        if (matchesSearch && matchesStatus) {
+                            row.classList.remove('hidden');
+                            visibleCount++;
+                        } else {
+                            row.classList.add('hidden');
+                        }
+                    });
+
+                    if (visibleCountEl) {
+                        visibleCountEl.textContent = visibleCount;
+                    }
+
+                    if (emptyState) {
+                        if (visibleCount === 0) {
+                            emptyState.classList.remove('hidden');
+                        } else {
+                            emptyState.classList.add('hidden');
+                        }
+                    }
+                }
+
+                // Real-time search listener
+                if (searchInput) {
+                    searchInput.addEventListener('input', filterTable);
+                }
+
+                // Status filter button listeners
+                filterButtons.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        activeStatus = btn.getAttribute('data-status') || 'all';
+
+                        // Update button active styles
+                        filterButtons.forEach(b => {
+                            b.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+                            b.classList.add('bg-slate-100', 'text-slate-600');
+                        });
+                        btn.classList.remove('bg-slate-100', 'text-slate-600');
+                        btn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+
+                        filterTable();
+                    });
+                });
+
+                // Reset filters button in empty state
+                if (resetFiltersBtn) {
+                    resetFiltersBtn.addEventListener('click', () => {
+                        if (searchInput) searchInput.value = '';
+                        activeStatus = 'all';
+
+                        filterButtons.forEach(b => {
+                            if (b.getAttribute('data-status') === 'all') {
+                                b.classList.remove('bg-slate-100', 'text-slate-600');
+                                b.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+                            } else {
+                                b.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+                                b.classList.add('bg-slate-100', 'text-slate-600');
+                            }
+                        });
+
+                        filterTable();
+                    });
+                }
+            } catch (error) {
+                console.error('Initialization error:', error);
+            }
+        });
+    </script>
 </body>
 </html>
